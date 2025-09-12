@@ -1,0 +1,54 @@
+# -------------------
+# Python
+# -------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------
+# Environment
+# -------------------
+.env
+.env.*
+!.env.example
+
+# -------------------
+# Docker
+# -------------------
+*.pid
+*.log
+*.lock
+docker-compose.override.yml
+data/
+
+# -------------------
+# IDE / Editor
+# -------------------
+.vscode/
+.idea/
+*.swp
+*~
+
+# -------------------
+# OS-specific
+# -------------------
+.DS_Store
+Thumbs.db
+
+# -------------------
+# Project-specific
+# -------------------
+# Shared volume (data mount)
+data/
